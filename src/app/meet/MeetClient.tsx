@@ -452,7 +452,7 @@ function MeetRoom() {
         const firstName = (nameRef.current || "").trim().split(" ")[0];
         const greeting = accessRef.current?.host
           ? "Hello Stephen — I'm here and ready whenever you are."
-          : `Hello${firstName ? ` ${firstName}` : ""}! I'm Toti, Stephen's AI assistant. Welcome to your call — I can see and hear you, so whenever you're ready, tell me a little about yourself and your business.`;
+          : `Hello${firstName ? ` ${firstName}` : ""}! I'm Toti, Stephen's AI assistant. Welcome to your call — I can hear you clearly, so whenever you're ready, tell me a little about yourself and your business.`;
         setTimeout(() => {
           anam.talk(greeting).catch(() => undefined);
         }, 2500);
