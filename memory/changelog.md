@@ -391,3 +391,7 @@ Added digiassist-online-store with BPAI video ErMnUna9T1E and matching eight-pag
 
 ## 2026-12-19 — [Codex] Free online business workbook placements
 Added the approved BuildProfitAI cover and signup on the home, tools and video library pages, plus six related lessons. The full signup URL carries source and page attribution. The existing lesson-specific PDF signup remains in place.
+
+## 2026-12-19 — [Codex] Refocus the workbook cards on digital agencies
+
+- Updated the title, cover, and copy to feature the 14-day Digi Assist AI trial with the existing BuildProfitAI tracking URLs.
