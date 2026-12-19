@@ -1,3 +1,4 @@
+import OnlineBusinessWorkbook from "@/components/OnlineBusinessWorkbook";
 import Hero from "@/components/Hero";
 import AwardShowcase from "@/components/AwardShowcase";
 import MeetToti from "@/components/MeetToti";
@@ -12,6 +13,9 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <OnlineBusinessWorkbook placement="home" />
+      </div>
       <AwardShowcase />
       <MeetToti />
       <ServicesOverview />
