@@ -390,4 +390,4 @@ Added claude-website-copy with approved 12:23 Steve Toti lesson FhhOj_XZpHs, thu
 Added digiassist-online-store with BPAI video ErMnUna9T1E and matching eight-page protected workbook. Player and newsletter consent unchanged. Release checks pending.
 
 ## 2026-12-19 — [Codex] Free online business workbook placements
-Added the approved BuildProfitAI cover and signup on the home, training and video library pages, plus six related lessons. The full signup URL carries source and page attribution. The existing lesson-specific PDF signup remains in place.
+Added the approved BuildProfitAI cover and signup on the home, tools and video library pages, plus six related lessons. The full signup URL carries source and page attribution. The existing lesson-specific PDF signup remains in place.

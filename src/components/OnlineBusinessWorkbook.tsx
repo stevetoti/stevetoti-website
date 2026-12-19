@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { ArrowUpRight, BookOpen } from "lucide-react";
 
-type Placement = "home" | "training" | "videos" | `videos-${string}`;
+type Placement = "home" | "tools" | "videos" | `videos-${string}`;
 
 export default function OnlineBusinessWorkbook({ placement }: { placement: Placement }) {
   const signup = new URL("https://www.buildprofitai.com/start");

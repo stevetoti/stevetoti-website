@@ -1,6 +1,5 @@
 "use client";
 
-import OnlineBusinessWorkbook from "@/components/OnlineBusinessWorkbook";
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -487,10 +486,6 @@ export default function TrainingClient() {
           </div>
         </div>
       </section>
-
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <OnlineBusinessWorkbook placement="training" />
-      </div>
 
       {/* ============================ The Two Phases ========================== */}
       <section className="py-20 relative">
