@@ -1,3 +1,4 @@
+import OnlineBusinessWorkbook from "@/components/OnlineBusinessWorkbook";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -88,6 +89,10 @@ export default async function ToolsPage() {
           </div>
         </div>
       </section>
+
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <OnlineBusinessWorkbook placement="tools" />
+      </div>
 
       {/* Tools */}
       <section id="tools" className="scroll-mt-24 py-12 md:py-20">
