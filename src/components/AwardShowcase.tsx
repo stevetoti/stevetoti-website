@@ -13,14 +13,19 @@ interface GalleryImage {
 
 const galleryImages: GalleryImage[] = [
   {
+    src: "/images/ghana-ai-summit/winners-group.jpg",
+    alt: "Awards-night group photo at the Ghana AI Summit & Awards 2026",
+    caption: "Awards-night group photo at the Ghana AI Summit & Awards 2026",
+  },
+  {
     src: "/images/ghana-ai-summit/award-trophy.jpg",
     alt: "AI Personality of the Year 2026 award trophy - Stephen Narh Junior Totimeh",
     caption: "AI Personality of the Year 2026 — awarded to Stephen Totimeh, Digi Assist AI Ghana Limited",
   },
   {
     src: "/images/ghana-ai-summit/receiving-award.jpg",
-    alt: "Stephen Totimeh receiving the AI Personality of the Year award on stage",
-    caption: "Receiving the award on stage at the Ghana AI Summit & Awards 2026",
+    alt: "AI Personality of the Year award presentation on stage",
+    caption: "Award presentation at the Ghana AI Summit & Awards 2026",
   },
   {
     src: "/images/ghana-ai-summit/stage-celebration.jpg",
@@ -29,13 +34,8 @@ const galleryImages: GalleryImage[] = [
   },
   {
     src: "/images/ghana-ai-summit/team-celebration.jpg",
-    alt: "Stephen Totimeh celebrating the award with colleagues",
+    alt: "Team celebrating at the Ghana AI Summit & Awards",
     caption: "Celebrating the win with the team",
-  },
-  {
-    src: "/images/ghana-ai-summit/winners-group.jpg",
-    alt: "Group photo of all award winners at the Ghana AI Summit & Awards 2026",
-    caption: "All the winners of the Ghana AI Summit & Awards 2026",
   },
 ];
 
@@ -120,8 +120,9 @@ export default function AwardShowcase() {
                 <Image
                   src={galleryImages[0].src}
                   alt={galleryImages[0].alt}
-                  width={800}
-                  height={800}
+                  width={1920}
+                  height={971}
+                  sizes="(max-width: 640px) 95vw, 512px"
                   className="object-cover w-full transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-gray-950/70 via-transparent to-transparent" />

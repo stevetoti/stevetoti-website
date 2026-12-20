@@ -395,3 +395,7 @@ Added the approved BuildProfitAI cover and signup on the home, tools and video l
 ## 2026-12-19 — [Codex] Refocus the workbook cards on digital agencies
 
 - Updated the title, cover, and copy to feature the 14-day Digi Assist AI trial with the existing BuildProfitAI tracking URLs.
+
+## 2026-12-20 — [Codex] Feature the awards-night group photo
+
+- Made the group photo the lead image and corrected the award presentation caption and related alt text. Used the same group photo in Tools.
