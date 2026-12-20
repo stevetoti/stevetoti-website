@@ -186,8 +186,8 @@ export default async function ToolsPage() {
           <div className="glass-card grid items-center gap-10 overflow-hidden p-6 md:p-10 lg:grid-cols-5">
             <div className="relative aspect-[4/3] overflow-hidden rounded-2xl lg:col-span-2">
               <Image
-                src="/images/ghana-ai-summit/receiving-award.jpg"
-                alt="Stephen Totimeh receiving the AI Personality of the Year award"
+                src="/images/ghana-ai-summit/winners-group.jpg"
+                alt="Awards-night group photo at the Ghana AI Summit & Awards 2026"
                 fill
                 sizes="(min-width: 1024px) 40vw, 100vw"
                 className="object-cover"
