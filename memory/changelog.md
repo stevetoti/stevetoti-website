@@ -399,3 +399,6 @@ Added the approved BuildProfitAI cover and signup on the home, tools and video l
 ## 2026-12-20 — [Codex] Feature the awards-night group photo
 
 - Made the group photo the lead image and corrected the award presentation caption and related alt text. Used the same group photo in Tools.
+
+## 2026-12-26 — [Claude Code] Approved "Build a WordPress Website with Claude in 2027" lesson
+Stephen approved the 35:09 lesson in Toti Room, had it published on Steve Toti (YouTube `YcSp4d8Q6pY`, public) and asked for it in both libraries. Added `build-wordpress-website-with-claude` first in `src/lib/video-library.ts` with 30 chapters, nine steps, tools hostinger/wordpress/elementor/claude-code, the thumbnail and the matching ten-page protected workbook (`private/video-guides/build-wordpress-website-with-claude.pdf`, SHA256 a148f5c7…870c533). Player, consent and download flow unchanged. Types, lint, both focused tests and the production build pass. Release result follows.

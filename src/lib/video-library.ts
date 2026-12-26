@@ -1,6 +1,184 @@
 export interface VideoEpisode { slug: string; channel: string; title: string; duration: string; youtubeId: string | null; summary: string; image: string; guide: string; tools: string[]; chapters: string[][]; steps: string[][]; note: string; guideVersion?: string; }
 export const episodes: VideoEpisode[] = [
 {
+  "slug": "build-wordpress-website-with-claude",
+  "channel": "Steve Toti",
+  "title": "Build a WordPress Website with Claude in 2027 (Full Beginner Guide)",
+  "duration": "35:09",
+  "youtubeId": "YcSp4d8Q6pY",
+  "summary": "Describe a small-business website in plain English and watch Claude Code build it in WordPress with free Elementor. See every place Claude got it wrong, the fixes, an honest launch list and four ways to earn from the skill.",
+  "image": "/images/videos/build-wordpress-website-with-claude.jpg",
+  "guide": "/downloads/videos/build-wordpress-website-with-claude.pdf",
+  "guideVersion": "26 December 2026",
+  "tools": [
+    "hostinger",
+    "wordpress",
+    "elementor",
+    "claude-code"
+  ],
+  "chapters": [
+    [
+      "00:00",
+      "Describe it. Watch it get built."
+    ],
+    [
+      "00:36",
+      "What we will build: Harbour Lane Bookkeeping"
+    ],
+    [
+      "01:45",
+      "What you need, and what Claude Code is"
+    ],
+    [
+      "03:11",
+      "Hosting: the 48-month plan and coupon DISCOUNT7"
+    ],
+    [
+      "05:00",
+      "Fresh start: reset the demo site with WP Reset"
+    ],
+    [
+      "05:59",
+      "First settings, theme and Elementor"
+    ],
+    [
+      "07:01",
+      "Connect Claude Code to Elementor safely"
+    ],
+    [
+      "08:56",
+      "Upload images and test the connection"
+    ],
+    [
+      "10:03",
+      "The brief, and a six-part brief you can reuse"
+    ],
+    [
+      "11:54",
+      "Watch Claude build the Home page"
+    ],
+    [
+      "12:35",
+      "Check it as a visitor, then fix it"
+    ],
+    [
+      "13:45",
+      "Three more pages in one prompt"
+    ],
+    [
+      "14:49",
+      "Menu and footer: what Claude cannot do"
+    ],
+    [
+      "15:26",
+      "By hand: front page and menu"
+    ],
+    [
+      "16:43",
+      "Claude's advice was wrong: the real fix"
+    ],
+    [
+      "17:33",
+      "What went wrong, and what to do"
+    ],
+    [
+      "18:32",
+      "Phone check"
+    ],
+    [
+      "19:34",
+      "Page titles and descriptions"
+    ],
+    [
+      "20:08",
+      "Launch check: tested, and not tested"
+    ],
+    [
+      "20:51",
+      "Closing loose ends: buttons, phone menu, email"
+    ],
+    [
+      "23:24",
+      "The fix prompt in four lines"
+    ],
+    [
+      "23:59",
+      "Install an SEO plugin by hand"
+    ],
+    [
+      "25:06",
+      "What it cost and how long it took"
+    ],
+    [
+      "26:08",
+      "Five beginner mistakes and common questions"
+    ],
+    [
+      "27:17",
+      "Four ways to earn from this skill"
+    ],
+    [
+      "30:15",
+      "Pricing, content, care plans and handover"
+    ],
+    [
+      "32:33",
+      "What to add next, and other kinds of business"
+    ],
+    [
+      "33:49",
+      "Your practice this week"
+    ],
+    [
+      "34:17",
+      "Join the free Build Profit AI community"
+    ],
+    [
+      "34:31",
+      "Where to start, and what comes next"
+    ]
+  ],
+  "steps": [
+    [
+      "Get hosting and a domain",
+      "Follow the checkout up to the payment step with the coupon applied. The hosting link on our tools page is an affiliate link; nothing was bought in the lesson."
+    ],
+    [
+      "Start from a clean WordPress site",
+      "Reset a demo site with WP Reset (never a live site), choose Post name permalinks, and install the Hello Elementor theme and the free Elementor plugin."
+    ],
+    [
+      "Connect Claude Code to Elementor",
+      "Switch on Elementor's AI doorway and connect Claude Code. Treat the connection key like a password; it is hidden in the lesson on purpose."
+    ],
+    [
+      "Write a six-part brief",
+      "Tell Claude who the business is, who the visitors are, the tone, the colours, the sections in order and the rules. The workbook has the brief to copy."
+    ],
+    [
+      "Let Claude build, then check as a visitor",
+      "Watch Claude build Home, Services, About and Contact for the fictional Harbour Lane Bookkeeping. Judge the page you see, not the message Claude sends."
+    ],
+    [
+      "Do by hand what Claude cannot",
+      "Set the front page, build the menu and fix the link colour yourself. The lesson shows a piece of Claude's advice that was wrong and the simple fix that worked."
+    ],
+    [
+      "Check on a phone-sized screen and fix",
+      "Find a real fault on the small screen and correct it with the four-line fix prompt: what I see, what I want, what must not change, tell me what you changed."
+    ],
+    [
+      "Keep an honest launch list",
+      "Write down what was tested and what was not. In this lesson the page titles were not pasted in, and there was no real phone test, speed test or contact form."
+    ],
+    [
+      "Earn from the skill",
+      "Four routes: websites for local businesses, monthly care plans, work for agencies and affiliate income, with pricing, scope and a handover the client can trust. No income is promised."
+    ]
+  ],
+  "note": "Harbour Lane Bookkeeping is a fictional business built on our own demo website. The build is genuine screen footage of Claude Code working through Elementor. The checkout is a demonstration; nothing was bought. The hosting link is an affiliate link. Not done in the lesson: page titles and descriptions pasted in, a test on a real phone or tablet, a speed test and a contact form. No income is promised. Toti is an AI presenter using Steve's approved likeness and voice."
+},
+{
   "slug": "digiassist-online-store",
   "title": "Build an Online Store with Digi Assist AI: Products, Design and Basket Checks",
   "channel": "BuildProfitAI",
