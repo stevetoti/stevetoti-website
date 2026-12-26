@@ -402,3 +402,6 @@ Added the approved BuildProfitAI cover and signup on the home, tools and video l
 
 ## 2026-12-26 — [Claude Code] Approved "Build a WordPress Website with Claude in 2027" lesson
 Stephen approved the 35:09 lesson in Toti Room, had it published on Steve Toti (YouTube `YcSp4d8Q6pY`, public) and asked for it in both libraries. Added `build-wordpress-website-with-claude` first in `src/lib/video-library.ts` with 30 chapters, nine steps, tools hostinger/wordpress/elementor/claude-code, the thumbnail and the matching ten-page protected workbook (`private/video-guides/build-wordpress-website-with-claude.pdf`, SHA256 a148f5c7…870c533). Player, consent and download flow unchanged. Types, lint, both focused tests and the production build pass. Release result follows.
+
+## 2026-12-26 — [Claude Code] Claude WordPress lesson production verified
+Commit f27547d (rebased onto 903b51e), deployment stevetoti-website-k0v8ridmh READY, Production, by `npx vercel --prod` from a clean tree. Live: /videos lists the lesson, /videos/build-wordpress-website-with-claude HTTP 200 with YouTube YcSp4d8Q6pY, thumbnail 200, unsigned guide route 403, old static PDF path 404. Not checked: playback in a browser and a signed workbook download after signup.
