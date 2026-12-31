@@ -1,6 +1,130 @@
 export interface VideoEpisode { slug: string; channel: string; title: string; duration: string; youtubeId: string | null; summary: string; image: string; guide: string; tools: string[]; chapters: string[][]; steps: string[][]; note: string; guideVersion?: string; }
 export const episodes: VideoEpisode[] = [
 {
+  "slug": "make-your-website-work-on-a-phone",
+  "channel": "Steve Toti",
+  "title": "Make Your WordPress Website Work on a Phone (Elementor Mobile Navigation Tutorial)",
+  "duration": "11:28",
+  "youtubeId": "_GJLCruD5SU",
+  "summary": "Check a website at phone size, rebuild its header as real navigation buttons in free Elementor, make a change that only phones get, and test every page as a logged-out visitor.",
+  "image": "/images/videos/make-your-website-work-on-a-phone.jpg",
+  "guide": "/downloads/videos/make-your-website-work-on-a-phone.pdf",
+  "guideVersion": "31 December 2026",
+  "tools": [
+    "wordpress",
+    "elementor"
+  ],
+  "chapters": [
+    [
+      "00:00",
+      "Make the next tap obvious"
+    ],
+    [
+      "00:34",
+      "Keep what already works"
+    ],
+    [
+      "01:05",
+      "Audit the phone view first"
+    ],
+    [
+      "01:45",
+      "Desktop, Tablet and Mobile"
+    ],
+    [
+      "02:15",
+      "Back up before you change"
+    ],
+    [
+      "02:43",
+      "Rebuild the header from real elements"
+    ],
+    [
+      "03:24",
+      "Style one button for a thumb"
+    ],
+    [
+      "04:00",
+      "Duplicate, relabel and relink"
+    ],
+    [
+      "04:38",
+      "Space the buttons"
+    ],
+    [
+      "05:13",
+      "Make a phone-only change"
+    ],
+    [
+      "05:49",
+      "Fix the contrast"
+    ],
+    [
+      "06:25",
+      "Review the rest of the page"
+    ],
+    [
+      "06:57",
+      "Publish and reuse the header"
+    ],
+    [
+      "07:37",
+      "Test as a logged-out visitor"
+    ],
+    [
+      "08:13",
+      "Review every page completely"
+    ],
+    [
+      "08:42",
+      "Complete website preview - phone and desktop"
+    ],
+    [
+      "10:10",
+      "Complete real launch checks"
+    ],
+    [
+      "10:40",
+      "Practise and join our community"
+    ]
+  ],
+  "steps": [
+    [
+      "Audit the phone view first",
+      "Scroll the page at phone size from top to bottom and write down what you actually see before changing any setting."
+    ],
+    [
+      "Save a backup you can see",
+      "Save the page as a template with a clear name and date, then confirm it is listed in the site template library."
+    ],
+    [
+      "Rebuild the header from real elements",
+      "Add a Flexbox beside the old text block and place a button inside it with a real link and enough padding for a thumb. In the lesson the button measured 48px tall."
+    ],
+    [
+      "Duplicate, relabel and relink",
+      "Copy the button for each page and change both the label and the link. A copied button with the old link looks finished and is not."
+    ],
+    [
+      "Make a phone-only change",
+      "Switch to the phone view and set each button's Flex Size to Grow. Then go back to desktop and confirm nothing changed there."
+    ],
+    [
+      "Fix the contrast",
+      "The first version had dark text on a dark green button. Change the text to white and check it is easy to read."
+    ],
+    [
+      "Reuse the header on the other pages",
+      "Publish, copy the header container and paste it onto a container on the next page. In the lesson, pasting onto the old text block did nothing."
+    ],
+    [
+      "Test as a logged-out visitor",
+      "At phone width, tap Home, About and Contact. Check that each page opens, no page scrolls sideways and each button is easy to tap."
+    ]
+  ],
+  "note": "Clear Desk Support is a fictional training business on our own demo website. The build is genuine screen footage of WordPress and the free Elementor editor. This lesson covers navigation and phone layout only. No inbox or enquiry form is set up or tested, and testing on real phones is left for you to do before a real launch. Toti is an AI presenter using Steve's approved likeness and voice."
+},
+{
   "slug": "build-wordpress-website-with-claude",
   "channel": "Steve Toti",
   "title": "Build a WordPress Website with Claude in 2027 (Full Beginner Guide)",

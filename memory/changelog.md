@@ -405,3 +405,6 @@ Stephen approved the 35:09 lesson in Toti Room, had it published on Steve Toti (
 
 ## 2026-12-26 — [Claude Code] Claude WordPress lesson production verified
 Commit f27547d (rebased onto 903b51e), deployment stevetoti-website-k0v8ridmh READY, Production, by `npx vercel --prod` from a clean tree. Live: /videos lists the lesson, /videos/build-wordpress-website-with-claude HTTP 200 with YouTube YcSp4d8Q6pY, thumbnail 200, unsigned guide route 403, old static PDF path 404. Not checked: playback in a browser and a signed workbook download after signup.
+
+## 2026-12-31 — [Claude Code] Approved "Make Your WordPress Website Work on a Phone" lesson
+Stephen approved the 11:28 lesson in Toti Room and asked for it to be published on Steve Toti (YouTube `_GJLCruD5SU`). Added `make-your-website-work-on-a-phone` first in `src/lib/video-library.ts` with 18 chapters, eight steps, tools wordpress/elementor, the thumbnail and the matching seven-page protected workbook (SHA256 57329768d9a2…). Player, consent and download flow unchanged. Types, lint, both focused tests and the production build pass. Not on buildprofitai.com: a new lesson there sends the newsletter by itself.
