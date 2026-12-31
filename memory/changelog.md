@@ -408,3 +408,7 @@ Commit f27547d (rebased onto 903b51e), deployment stevetoti-website-k0v8ridmh RE
 
 ## 2026-12-31 — [Claude Code] Approved "Make Your WordPress Website Work on a Phone" lesson
 Stephen approved the 11:28 lesson in Toti Room and asked for it to be published on Steve Toti (YouTube `_GJLCruD5SU`). Added `make-your-website-work-on-a-phone` first in `src/lib/video-library.ts` with 18 chapters, eight steps, tools wordpress/elementor, the thumbnail and the matching seven-page protected workbook (SHA256 57329768d9a2…). Player, consent and download flow unchanged. Types, lint, both focused tests and the production build pass. Not on buildprofitai.com: a new lesson there sends the newsletter by itself.
+
+## 2026-12-31 — [Claude Code] Approved Build Profit AI "Enquiry Journey" lesson
+Stephen approved the 11:23 lesson in Toti Room and asked for it to be published on Build Profit AI (YouTube `aNZuaFVyNGo`). Added `digiassist-enquiry-journey` first in `src/lib/video-library.ts` with 17 chapters, eight steps, tool digiassistai, the thumbnail and the matching six-page protected workbook (SHA256 32716f3d5bb5…). The video description links to this page. Not on buildprofitai.com: a new lesson there sends the newsletter by itself.
+The phone lesson of the same day is live: 3bc9115, page 200, picture 200, workbook not reachable by direct URL.

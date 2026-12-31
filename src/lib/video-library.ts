@@ -1,6 +1,125 @@
 export interface VideoEpisode { slug: string; channel: string; title: string; duration: string; youtubeId: string | null; summary: string; image: string; guide: string; tools: string[]; chapters: string[][]; steps: string[][]; note: string; guideVersion?: string; }
 export const episodes: VideoEpisode[] = [
 {
+  "slug": "digiassist-enquiry-journey",
+  "channel": "BuildProfitAI",
+  "title": "Build a Service-Business Enquiry Journey with Digi Assist AI (Step by Step)",
+  "duration": "11:23",
+  "youtubeId": "aNZuaFVyNGo",
+  "summary": "Give a website one clear way to get in touch. Point the header button and a service page button at one real Contact page in Digi Assist AI, tell visitors what to send, and test the route on a desktop and on a phone.",
+  "image": "/images/videos/digiassist-enquiry-journey.jpg",
+  "guide": "/downloads/videos/digiassist-enquiry-journey.pdf",
+  "guideVersion": "31 December 2026",
+  "tools": [
+    "digiassistai"
+  ],
+  "chapters": [
+    [
+      "00:00",
+      "One clear enquiry journey"
+    ],
+    [
+      "00:36",
+      "Edit the site you already have"
+    ],
+    [
+      "01:08",
+      "Walk the existing journey"
+    ],
+    [
+      "01:44",
+      "Decide the action and the information"
+    ],
+    [
+      "02:17",
+      "Note your starting activity"
+    ],
+    [
+      "02:50",
+      "Put the action in the header"
+    ],
+    [
+      "03:26",
+      "Fix the service page button"
+    ],
+    [
+      "04:02",
+      "Tell visitors what to send"
+    ],
+    [
+      "04:40",
+      "Name the form for the visitor"
+    ],
+    [
+      "05:19",
+      "Check the phone preview"
+    ],
+    [
+      "05:46",
+      "Test the new route"
+    ],
+    [
+      "06:22",
+      "Test on a phone, logged out"
+    ],
+    [
+      "06:55",
+      "Say what was not tested"
+    ],
+    [
+      "07:30",
+      "Review every page completely"
+    ],
+    [
+      "08:01",
+      "Complete website preview - desktop and phone"
+    ],
+    [
+      "10:01",
+      "Complete real launch checks"
+    ],
+    [
+      "10:31",
+      "Practise and join our community"
+    ]
+  ],
+  "steps": [
+    [
+      "Walk the journey you already have",
+      "Press every button a visitor can press and write down where it really leads. In the lesson, a Contact us button pointed to a section of the homepage."
+    ],
+    [
+      "Decide one action",
+      "Choose the single thing a ready visitor should do. Ask only for what you need to reply: name, reply email, the service and a short description."
+    ],
+    [
+      "Change the header button",
+      "In Header and logo, set the label and link it to your real Contact page. In the lesson the change saved by itself and appeared on every page."
+    ],
+    [
+      "Fix the service page button",
+      "Point it at the same Contact page and use the same words, so every route leads to one place."
+    ],
+    [
+      "Tell visitors what to send",
+      "Rewrite the Contact page guidance and the form heading. Ask visitors to leave out passwords, payment details and private files."
+    ],
+    [
+      "Test the route on desktop and phone",
+      "Start from the homepage and from the service page while logged out. On a phone the header button is inside the menu."
+    ],
+    [
+      "Try the form empty",
+      "Press Send with nothing filled in. In the lesson the form did not send and the cursor moved to the required name field."
+    ],
+    [
+      "Prove delivery before you rely on it",
+      "Send one clearly labelled test, find it in the activity view and confirm the email. This was not done in the lesson."
+    ]
+  ],
+  "note": "Clear Desk Support is a fictional training business. The website work is genuine screen footage of Digi Assist AI, one of our own products; no new website was generated for this lesson. The form was not submitted, so where an enquiry is stored and whether an email is sent were not tested. No income or customer results are promised. Toti is an AI presenter using Steve's approved likeness and voice."
+},
+{
   "slug": "make-your-website-work-on-a-phone",
   "channel": "Steve Toti",
   "title": "Make Your WordPress Website Work on a Phone (Elementor Mobile Navigation Tutorial)",
