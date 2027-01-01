@@ -1,6 +1,134 @@
 export interface VideoEpisode { slug: string; channel: string; title: string; duration: string; youtubeId: string | null; summary: string; image: string; guide: string; tools: string[]; chapters: string[][]; steps: string[][]; note: string; guideVersion?: string; }
 export const episodes: VideoEpisode[] = [
 {
+  "slug": "build-about-and-contact-pages-in-elementor",
+  "channel": "Steve Toti",
+  "title": "Build About & Contact Pages in Elementor (Step-by-Step WordPress Tutorial)",
+  "duration": "10:53",
+  "youtubeId": "nw3M_0fIcXc",
+  "summary": "Build an About page in Elementor, fix it for phones, save it as your own template and reuse it for Contact, then link every page and test the whole visitor journey.",
+  "image": "/images/videos/build-about-and-contact-pages-in-elementor.jpg",
+  "guide": "/downloads/videos/build-about-and-contact-pages-in-elementor.pdf",
+  "guideVersion": "19 October 2026",
+  "tools": [
+    "wordpress",
+    "elementor"
+  ],
+  "chapters": [
+    [
+      "00:00",
+      "Build beyond the homepage"
+    ],
+    [
+      "00:28",
+      "Give every page a job"
+    ],
+    [
+      "01:01",
+      "Choose your page layout"
+    ],
+    [
+      "01:32",
+      "Connect the page links"
+    ],
+    [
+      "02:07",
+      "Build the About introduction"
+    ],
+    [
+      "02:41",
+      "Write useful About copy"
+    ],
+    [
+      "03:12",
+      "Style the section deliberately"
+    ],
+    [
+      "03:45",
+      "Give the button a real destination"
+    ],
+    [
+      "04:15",
+      "Explain the working process"
+    ],
+    [
+      "04:50",
+      "Fix the phone layout"
+    ],
+    [
+      "05:28",
+      "Save your own Site Template"
+    ],
+    [
+      "05:59",
+      "Reuse and edit for Contact"
+    ],
+    [
+      "06:32",
+      "Make the Contact page honest"
+    ],
+    [
+      "07:06",
+      "Connect the homepage"
+    ],
+    [
+      "07:39",
+      "Test the visitor journey"
+    ],
+    [
+      "08:12",
+      "Review every page completely"
+    ],
+    [
+      "08:46",
+      "Complete website preview - all three pages"
+    ],
+    [
+      "09:33",
+      "Complete real launch checks"
+    ],
+    [
+      "10:07",
+      "Practise and join our community"
+    ]
+  ],
+  "steps": [
+    [
+      "Give every page one job",
+      "Write down what Home, About and Contact are each for, and the one next step a visitor should take from each page."
+    ],
+    [
+      "Choose the layout and add the links",
+      "Open the About draft in Elementor. The lesson uses Elementor Canvas, which has no header, so it adds its own Home, About and Contact links. Keep your site's header if it already has a working one."
+    ],
+    [
+      "Build the introduction",
+      "Add a single-column Flexbox, one H1 heading and a short paragraph that says who the page is for. Use only facts you can support."
+    ],
+    [
+      "Give the button a real destination",
+      "Label the button with the next step and link it to the Contact page. The lesson keeps it to a maximum width of 280px."
+    ],
+    [
+      "Fix the phone layout",
+      "Switch to the mobile view, reduce the heading to 32px and the padding to 24px, then go back to desktop and confirm the larger sizes are still there."
+    ],
+    [
+      "Save your own template and reuse it",
+      "Save the page as a Site Template and insert it into the Contact draft. Remove the leftover original container, then replace every heading, paragraph, button and link."
+    ],
+    [
+      "Make the Contact page honest",
+      "Say what to include in a first enquiry and what to leave out. For a real business, add a contact method and test that a message arrives."
+    ],
+    [
+      "Connect and test every page",
+      "Add the links to the homepage, then click Home, About, Contact and back again. Read each page from top to bottom."
+    ]
+  ],
+  "note": "Clear Desk Support is a fictional training business on our own demo website. The build is genuine screen footage of WordPress and Elementor. No inbox or enquiry form is set up or tested in this lesson. The phone layout is checked in the editor preview, so test on real phones before a real launch. The next lesson replaces the simple text links with navigation buttons. Toti is an AI presenter using Steve's approved likeness and voice."
+},
+{
   "slug": "digiassist-enquiry-journey",
   "channel": "BuildProfitAI",
   "title": "Build a Service-Business Enquiry Journey with Digi Assist AI (Step by Step)",

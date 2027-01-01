@@ -412,3 +412,6 @@ Stephen approved the 11:28 lesson in Toti Room and asked for it to be published 
 ## 2026-12-31 — [Claude Code] Approved Build Profit AI "Enquiry Journey" lesson
 Stephen approved the 11:23 lesson in Toti Room and asked for it to be published on Build Profit AI (YouTube `aNZuaFVyNGo`). Added `digiassist-enquiry-journey` first in `src/lib/video-library.ts` with 17 chapters, eight steps, tool digiassistai, the thumbnail and the matching six-page protected workbook (SHA256 32716f3d5bb5…). The video description links to this page. Not on buildprofitai.com: a new lesson there sends the newsletter by itself.
 The phone lesson of the same day is live: 3bc9115, page 200, picture 200, workbook not reachable by direct URL.
+
+## 2027-01-01 — [Claude Code] Approved "Build About & Contact Pages in Elementor" lesson
+Stephen watched the 10:53 lesson and said "Publish it" for Steve Toti (YouTube `nw3M_0fIcXc`). Added `build-about-and-contact-pages-in-elementor` first in `src/lib/video-library.ts` with 19 chapters, eight steps, tools wordpress/elementor, the thumbnail and the matching eight-page protected workbook (SHA256 eaf2aa22008e…). Recorded in October, before the phone lesson that continues it. Player, consent and download flow unchanged. Not on buildprofitai.com: a new lesson there emails subscribers and needs his separate yes.
